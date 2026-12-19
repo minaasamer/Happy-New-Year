@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open your surprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cf"></canvas>
+
+<section id="gate">
+  <h2 class="disp">Enter the code to open door new year</h2>
+  <div id="stage">
+    <div class="doorwrap" id="dw">
+      <div class="inside disp" id="inside"></div>
+      <div class="door">
+        <i class="hg" style="top:12%"></i><i class="hg" style="top:46%"></i><i class="hg" style="top:80%"></i>
+        <div class="pan p1"><img class="bells" src="assets/bells.webp" alt="" onerror="this.remove()"></div>
+        <div class="pan p2"><img src="assets/santa-bell.webp" alt="" onerror="this.remove()"></div>
+        <div class="plate"></div><div class="knob"></div><div class="kick"></div>
+      </div>
+      <img class="garland" src="assets/garland.webp" alt="" onerror="this.remove()">
+    </div>
+    <div class="step"></div>
+  </div>
+  <form id="pw" autocomplete="off">
+    <input id="code" type="text" inputmode="numeric" maxlength="12" placeholder="••••" aria-label="Password">
+    <button type="submit">Unlock</button>
+    <div id="hint" role="status"></div>
+  </form>
+</section>
+
+<main id="main">
+  <div class="tree" id="tree"></div>
+
+  <div class="note">
+    <h1 class="disp" id="ltitle"></h1>
+    <p id="ltext"></p>
+    <div class="seal"><i></i></div>
+  </div>
+
+  <section class="song">
+    <div class="mp">
+      <div class="cover" id="cover"></div>
+      <div class="ct" id="ct">Click here to listen to music</div>
+      <div class="bar" id="bar"><i class="fill" id="fill"></i><b class="knob" id="knob"></b></div>
+      <div class="ctl">
+        <button id="prev" aria-label="Restart the song"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.5 12z" fill="#a81d2c"/></svg></button>
+        <button id="play" aria-label="Play or pause our song"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#f1ede4"/></svg></button>
+        <button id="next" aria-label="Skip forward 10 seconds"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM4 5l10.5 7L4 19z" fill="#a81d2c"/></svg></button>
+      </div>
+    </div>
+    <audio id="aud" loop></audio>
+  </section>
+
+  <section class="months">
+    <h2 class="disp">Our year, month by month</h2>
+    <div class="pols" id="pols"></div>
+  </section>
+
+  <div class="fin">
+    <div class="orn2"><i></i><b></b><i></i></div>
+    <div class="yr disp" id="yr"></div>
+    <p id="fin"></p>
+    <button id="wish">Make a wish</button>
+    <div class="orn2"><i></i><b></b><i></i></div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
